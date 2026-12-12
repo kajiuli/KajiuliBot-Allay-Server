@@ -9,8 +9,10 @@ KajiuliBot 的 **Allay** 适配仓库（v0.1.7）。
 ```bash
 export JAVA_HOME=/path/to/jdk-21
 ./gradlew :server-Allay:shadowJar \
-  -Dorg.gradle.java.installations.paths=/path/to/jdk-21
+  -Dorg.gradle.java.installations.paths=/path/to/jdk-21,/path/to/jdk-8
 ```
+
+（AdapterCommon 用 JDK 8 toolchain，所以路径里要带上 JDK 8，否则会报找不到 javaCompiler。）
 
 产物：`server/Allay/build/libs/KajiuliBot-Allay-0.1.7.jar`
 
